@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TableTorque — Power. Precision. TableTorque.</title>
+    <meta name="description"
+        content="TableTorque — Trusted car repair & service in Table View, Cape Town. Diagnostics, engine rebuilds, servicing, brakes, suspension and call-outs.">
+    <meta name="keywords"
+        content="Car mechanic Table View, Auto repair Cape Town, Engine rebuild Table View, Vehicle service Blouberg">
+    <meta name="geo.region" content="ZA-WC">
+    <meta name="geo.placename" content="Table View">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="TableTorque — Power. Precision. TableTorque.">
+    <meta property="og:description" content="Trusted car repair & service in Table View, Cape Town.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tabletorque.nemesisnet.co.za/">
+    <meta property="og:image" content="https://tabletorque.nemesisnet.co.za/assets/images/TableTorque-logo.jpg">
+    <meta property="og:site_name" content="TableTorque">
+    <meta property="og:locale" content="en_ZA">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/jpeg" href="assets/images/TableTorque-logo.jpg">
+    <link rel="apple-touch-icon" href="assets/images/TableTorque-logo.jpg" sizes="180x180">
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preload" href="assets/css/style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="assets/css/style.css">
+    </noscript>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Apply preferred theme early to avoid flash -->
+    <script>
+        (function () {
+            try {
+                const stored = localStorage.getItem('tt-theme');
+                const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                const theme = stored || (prefersDark ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {/* ignore */ }
+        })();
+    </script>
+
+    <!-- Canonical + Twitter Card -->
+    <link rel="canonical" href="https://tabletorque.nemesisnet.co.za/">
+    <meta name="author" content="TableTorque">
+    <meta name="robots" content="index,follow">
+    <meta name="theme-color" content="#0b0c0f">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@TableTorque">
+    <meta name="twitter:creator" content="@TableTorque">
+    <meta name="twitter:title" content="TableTorque — Power. Precision. TableTorque.">
+    <meta name="twitter:description"
+        content="Trusted car repair & service in Table View, Cape Town. Diagnostics, rebuilds, servicing, brakes & suspension.">
+    <meta name="twitter:image" content="https://tabletorque.nemesisnet.co.za/assets/images/TableTorque-logo.jpg">
+
+    <!-- JSON-LD LocalBusiness (AutoRepair) -->
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "TableTorque",
+  "image": "https://tabletorque.nemesisnet.co.za/assets/images/TableTorque-logo.jpg",
+    "@id": "https://tabletorque.nemesisnet.co.za/#business",
+    "url": "https://tabletorque.nemesisnet.co.za/",
+    "telephone": "+27-21-000-0000",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Dikkop Crescent",
+      "addressLocality": "Table View",
+      "addressRegion": "Western Cape",
+      "postalCode": "7441",
+      "addressCountry": "ZA"
+    },
+    "openingHours": ["Mo-Fr 08:00-17:00"],
+    "geo": { "@type": "GeoCoordinates", "latitude": -33.826, "longitude": 18.484 },
+    "sameAs": ["https://www.facebook.com/","https://www.instagram.com/" ]
+  }
+  </script>
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How soon can you diagnose my vehicle?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most diagnostics are completed within 24 hours with logged fault codes, video updates, and next steps agreed before repairs start."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you use OEM or aftermarket parts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "OEM parts are sourced whenever available; otherwise premium aftermarket components that meet OEM specifications are used and recorded on your service file."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What warranties do you provide?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Labour is covered for 6 months or 10,000 km while parts carry supplier-backed warranties. Written documentation accompanies every job."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you collect my car or offer call-outs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, TableTorque provides call-outs and vehicle collection within Table View and nearby suburbs for jobs requiring workshop equipment."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light glass-nav position-fixed w-100" style="z-index: 999;"
+        aria-label="Primary">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+                <img src="assets/images/TableTorque-logo.jpg" class="brand-logo" alt="TableTorque logo">
+                <span>TableTorque</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#highlights">Highlights</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-3">
+                        <button id="themeToggle" class="btn btn-outline-theme btn-sm theme-toggle" type="button"
+                            aria-label="Toggle color theme">
+                            <span class="icon-sun" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 4.5V2M12 22v-2.5M5.64 5.64 4.22 4.22M19.78 19.78l-1.42-1.42M4.5 12H2m20 0h-2.5M5.64 18.36 4.22 19.78M19.78 4.22l-1.42 1.42"
+                                        stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                                    <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6" />
+                                </svg>
+                            </span>
+                            <span class="icon-moon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a8.5 8.5 0 1 0 11.5 11.5Z"
+                                        stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="hero" class="section-block d-flex align-items-center hero-banner hero-with-bg" aria-label="Hero">
+        <div class="container text-center reveal">
+            <h1 class="display-4 fw-bold">Power. Precision. TableTorque.</h1>
+            <p class="lead mb-4">Reliable local car repair services in Table View — diagnostics, rebuilds, servicing,
+                brakes & more.</p>
+            <div class="d-flex justify-content-center gap-3 hero-actions">
+                <a href="#contact" class="btn btn-primary btn-lg" aria-label="Book a Service">Book a Service</a>
+                <a href="tel:+27210000000" class="btn btn-outline-light btn-lg" aria-label="Call Now">Call Now</a>
+                <a href="https://wa.me/27710000000" target="_blank" rel="noopener" class="btn btn-success btn-lg"
+                    aria-label="WhatsApp">WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="py-5 section-block">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="glass p-4 reveal">
+                        <img src="assets/images/workshop_interior.jpg" class="img-fluid rounded mb-3"
+                            alt="TableTorque Workshop Interior" loading="lazy">
+                        <h2>About TableTorque</h2>
+                        <p>Family-run workshop in Table View with years of experience. We value honesty, fair pricing
+                            and proper diagnostics.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center reveal" data-delay="100">
+                    <div class="glass p-4 h-100 about-highlights text-start">
+                        <h3 class="mb-3">Workshop credentials</h3>
+                        <ul class="about-metrics list-unstyled mb-0">
+                            <li>
+                                <span class="badge rounded-pill bg-primary-subtle text-primary">15+ yrs</span>
+                                Family-run automotive experts focused on Cape Town motorists.
+                            </li>
+                            <li>
+                                <span class="badge rounded-pill bg-success-subtle text-success">24h</span>
+                                Rapid diagnostics turnaround with transparent repair reports.
+                            </li>
+                            <li>
+                                <span class="badge rounded-pill bg-info-subtle text-info">98%</span>
+                                Customer satisfaction across servicing, rebuilds, and upgrades.
+                            </li>
+                        </ul>
+                        <p class="mt-4 mb-0 small text-muted">Every vehicle is logged with torque specs, fluid history,
+                            and handover checklists so you always know the next step.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-5 bg-light section-block">
+        <div class="container">
+            <h2 class="mb-4">Services</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+                <div class="col-md-4">
+                    <div class="glass p-3 h-100 reveal">
+                        <img src="assets/images/diagnostic_tools.jpg" class="img-fluid rounded mb-3"
+                            alt="Diagnostic Tools" loading="lazy">
+                        <h5>Diagnostics & Fault Finding</h5>
+                        <p>Modern diagnostic tools to quickly find the problem.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass p-3 h-100 reveal">
+                        <img src="assets/images/engine_work.jpg" class="img-fluid rounded mb-3" alt="Engine Work"
+                            loading="lazy">
+                        <h5>Engine Overhauls & Rebuilds</h5>
+                        <p>Expert rebuilds and performance tuning.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass p-3 h-100 reveal">
+                        <img src="assets/images/car_service.jpg" class="img-fluid rounded mb-3" alt="Car Service"
+                            loading="lazy">
+                        <h5>Servicing & Maintenance</h5>
+                        <p>Scheduled maintenance and safety inspections.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass p-3 h-100 reveal" data-delay="60">
+                        <h5>Brake & Suspension</h5>
+                        <p>Precision brake servicing and suspension upgrades for confident handling.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass p-3 h-100 reveal" data-delay="90">
+                        <h5>Call-Out Assistance</h5>
+                        <p>Mobile mechanic support in Table View & Blouberg for breakdowns and quick fixes.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass p-3 h-100 reveal" data-delay="120">
+                        <h5>Performance & Fleet Care</h5>
+                        <p>Custom tuning, fleet servicing schedules, and compliance checklists for business vehicles.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights -->
+    <section id="highlights" class="py-5 section-block">
+        <div class="container">
+            <div class="row justify-content-between align-items-center mb-4">
+                <div class="col-lg-6">
+                    <h2 class="mb-2">Why drivers trust TableTorque</h2>
+                    <p class="text-muted mb-0">Certified workmanship, OEM-grade diagnostics, and a responsive crew for
+                        Cape Town motorists.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                    <a href="#contact" class="btn btn-primary">Book your slot</a>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card glass reveal">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19.5 13.5c0 4.142-3.358 7.5-7.5 7.5s-7.5-3.358-7.5-7.5 3.358-7.5 7.5-7.5"
+                                    stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                                <path d="M12 2.5c4.142 0 7.5 3.358 7.5 7.5a7.48 7.48 0 0 1-1.67 4.715L12 12"
+                                    stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>OEM Diagnostics</h3>
+                        <p>Dealer-level diagnostic gear isolates faults fast, saving you guesswork and unnecessary
+                            spend.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card glass reveal" data-delay="80">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 12h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                                <path d="M7 8h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                                <path d="M9 16h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                                <path d="M5 5h14l1 7-1 7H5L4 12l1-7Z" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Transparent reports</h3>
+                        <p>Photo and video updates outline repairs, parts, and next steps so you're never left guessing.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card glass reveal" data-delay="140">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M7 21v-5m10 5v-5" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" />
+                                <path d="M3 16h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                                <path d="M6 13V5.5C6 4.12 7.12 3 8.5 3h7A2.5 2.5 0 0 1 18 5.5V13" stroke="currentColor"
+                                    stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Warranty-backed labour</h3>
+                        <p>We stand by our repairs with written guarantees and use trusted OEM or premium aftermarket
+                            parts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-5 bg-light section-block">
+        <div class="container">
+            <h2 class="mb-4">Testimonials</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+                <div class="col reveal">
+                    <article class="testimonial-card glass h-100 p-4">
+                        <p class="testimonial-quote">"Great service and honest pricing — highly recommended."</p>
+                        <div class="testimonial-meta">
+                            <span class="name">Jane D.</span>
+                            <span class="detail">Table View</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col reveal" data-delay="60">
+                    <article class="testimonial-card glass h-100 p-4">
+                        <p class="testimonial-quote">"Their diagnostics nailed the issue first time. My car's running
+                            better than ever."</p>
+                        <div class="testimonial-meta">
+                            <span class="name">Khaya M.</span>
+                            <span class="detail">Parklands</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col reveal" data-delay="90">
+                    <article class="testimonial-card glass h-100 p-4">
+                        <p class="testimonial-quote">"Transparent updates throughout the rebuild. I appreciated the
+                            regular photos."</p>
+                        <div class="testimonial-meta">
+                            <span class="name">Roxanne P.</span>
+                            <span class="detail">Blouberg</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col reveal" data-delay="120">
+                    <article class="testimonial-card glass h-100 p-4">
+                        <p class="testimonial-quote">"Quick call-out when my brakes failed. Friendly and fast on-site
+                            repair."</p>
+                        <div class="testimonial-meta">
+                            <span class="name">Leo K.</span>
+                            <span class="detail">Table View</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col reveal" data-delay="150">
+                    <article class="testimonial-card glass h-100 p-4">
+                        <p class="testimonial-quote">"Whisper-quiet suspension after their upgrade — feels like a new
+                            car."</p>
+                        <div class="testimonial-meta">
+                            <span class="name">Nadia S.</span>
+                            <span class="detail">Sunset Beach</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col reveal" data-delay="180">
+                    <article class="testimonial-card glass h-100 p-4">
+                        <p class="testimonial-quote">"Fair quotes, no surprises, and the handover checklist gave real
+                            peace of mind."</p>
+                        <div class="testimonial-meta">
+                            <span class="name">Matthew C.</span>
+                            <span class="detail">Melkbosstrand</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-5 section-block">
+        <div class="container">
+            <div class="row align-items-start g-4">
+                <div class="col-lg-5">
+                    <h2 class="mb-3">Frequently asked questions</h2>
+                    <p class="text-muted mb-0">Quick answers about our turnaround times, parts policy, guarantees, and
+                        how to book your next visit.</p>
+                </div>
+                <div class="col-lg-7">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="faqOneHeading">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
+                                    How soon can you diagnose my vehicle?
+                                </button>
+                            </h3>
+                            <div id="faqOne" class="accordion-collapse collapse show" aria-labelledby="faqOneHeading"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Most diagnostics are completed within 24 hours. We log the fault codes, share a
+                                    video update, and discuss the repair plan before any work starts.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="faqTwoHeading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+                                    Do you use OEM or aftermarket parts?
+                                </button>
+                            </h3>
+                            <div id="faqTwo" class="accordion-collapse collapse" aria-labelledby="faqTwoHeading"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We source OEM parts whenever available, otherwise we recommend premium aftermarket
+                                    options that meet the same specifications. All parts are logged on your service
+                                    record.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="faqThreeHeading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
+                                    What warranties do you provide?
+                                </button>
+                            </h3>
+                            <div id="faqThree" class="accordion-collapse collapse" aria-labelledby="faqThreeHeading"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Labour carries a 6-month / 10,000 km warranty, while parts follow supplier coverage.
+                                    We provide written documentation for every job so you have proof of service.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="faqFourHeading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqFour" aria-expanded="false" aria-controls="faqFour">
+                                    Can you collect my car or offer call-outs?
+                                </button>
+                            </h3>
+                            <div id="faqFour" class="accordion-collapse collapse" aria-labelledby="faqFourHeading"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes. Within Table View and surrounding suburbs we provide call-outs and, when
+                                    needed, arrange collection to bring the vehicle into our workshop for deeper
+                                    repairs.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5 section-block">
+        <div class="container">
+            <h2 class="mb-4">Contact & Location</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="glass p-3 reveal">
+                        <p><strong>Operating hours:</strong> Mon–Fri 8:00–17:00</p>
+                        <p><strong>Phone:</strong> <a href="tel:+27210000000">+27 21 000 0000</a></p>
+                        <p><strong>WhatsApp:</strong> <a href="https://wa.me/27710000000">Chat on WhatsApp</a></p>
+                        <p><strong>Workshop:</strong> Dikkop Crescent, Table View</p>
+                        <p><button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#contactModal">Send a
+                                Message</button></p>
+                    </div>
+                </div>
+                <div class="col-lg-6 reveal">
+                    <!-- Google Maps embed (replace src with actual map) -->
+                    <div class="ratio ratio-16x9 glass overflow-hidden contact-map">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Dikkop%20Crescent%2C%20Table%20View&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="contactModalLabel">Send a message</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="3" required></textarea>
+                        </div>
+                        <div class="text-end">
+                            <button type="submit" class="btn btn-primary">Send</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-4 site-footer text-center">
+        <div class="container small">© <span id="footerStamp"></span> — Built & Powered by <a
+                href="https://nemesisnet.co.za" class="footer-link" rel="noopener">NemesisNet</a></div>
+    </footer>
+
+    <!-- Bootstrap bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- App script -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
